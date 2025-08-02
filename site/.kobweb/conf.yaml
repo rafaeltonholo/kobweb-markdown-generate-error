@@ -1,0 +1,14 @@
+site:
+  title: "Markdown Kobweb Call With Multiple Paragraphs"
+
+server:
+  files:
+    dev:
+      contentRoot: "build/processedResources/js/main/public"
+      script: "build/kotlin-webpack/js/developmentExecutable/markdownkobwebcallwithmultipleparagraphs.js"
+      api: "build/libs/markdownkobwebcallwithmultipleparagraphs.jar"
+    prod:
+      script: "build/kotlin-webpack/js/productionExecutable/markdownkobwebcallwithmultipleparagraphs.js"
+      siteRoot: ".kobweb/site"
+
+  port: 8080
